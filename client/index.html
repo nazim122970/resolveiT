@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d4ed8"><title>ResolveIT — University Helpdesk</title>
+<link rel="stylesheet" href="/css/styles.css">
+<script type="module" src="/js/app.js"></script>
+</head>
+<body>
+<section class="login" id="login">
+  <div class="brand"><h1>ResolveIT</h1><p>One helpdesk app. Every person sees the tools for their own role.</p><div class="roles"><span>Student</span><span>Technician</span><span>Admin</span></div></div>
+  <div class="login-side"><form class="login-box" id="login-form">
+    <h2>Sign in</h2><p class="muted">Use your ResolveIT account to continue.</p>
+    <label>Email<input id="email" type="email" autocomplete="username" required placeholder="you@university.edu"></label>
+    <label>Password<input id="password" type="password" autocomplete="current-password" required></label>
+    <p class="error" id="login-error" role="alert"></p><button class="btn gradient full">Sign in</button>
+    <p class="hint">Local demo accounts and setup instructions are available in README.md.</p>
+  </form></div>
+</section>
+<div class="shell hidden" id="app"><aside id="sidebar"></aside><main id="main"></main></div>
+<div class="toast hidden" id="toast" role="status"></div>
+</body></html>

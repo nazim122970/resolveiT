@@ -1,0 +1,17 @@
+services:
+  resolveit:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      SESSION_SECRET: ${SESSION_SECRET:?Set SESSION_SECRET in your environment}
+      DATABASE_PATH: /app/data/resolveit.sqlite
+      COOKIE_SECURE: "false"
+      ALLOW_DEMO_SEED: "false"
+    volumes:
+      - resolveit-data:/app/data
+    restart: unless-stopped
+volumes:
+  resolveit-data:
