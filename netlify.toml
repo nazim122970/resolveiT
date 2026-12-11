@@ -1,0 +1,4 @@
+# ResolveIT has no frontend framework or bundler: the browser app in client/
+# is plain HTML, CSS and ES modules served as-is, so there is no build step.
+[build]
+  publish = "client"
